@@ -1,0 +1,2 @@
+# Dependencias opcionales: instálalas solo si usas estas capacidades.
+SpeechRecognition>=3.10,<4.0

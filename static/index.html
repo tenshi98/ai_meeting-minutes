@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generador de minutas de reunión asistido por IA local (DeepSeek).">
+    <title>AI Meeting Minutes Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <h1>AI Meeting Minutes Generator</h1>
+        <p class="subtitle">Convierte una transcripción o un audio en minutas estructuradas.</p>
+
+        <form id="text-form">
+            <div class="field">
+                <label for="transcript">Transcripción de la reunión</label>
+                <textarea id="transcript" name="transcript" placeholder="Pega aquí la transcripción de la reunión..." required></textarea>
+            </div>
+            <button type="submit" id="submit-button">Generar minutas</button>
+        </form>
+
+        <section class="section">
+            <h2>Opcional: transcribir un audio</h2>
+            <form id="audio-form">
+                <div class="field">
+                    <label for="audio-file">Archivo de audio (WAV, AIFF o FLAC)</label>
+                    <input type="file" id="audio-file" name="file" accept=".wav,.aiff,.aif,.flac,audio/*" required>
+                </div>
+                <button type="submit" id="audio-button">Transcribir y generar minutas</button>
+            </form>
+        </section>
+
+        <h2>Resultado</h2>
+        <pre id="output">Las minutas aparecerán aquí...</pre>
+    </main>
+
+    <script src="/static/script.js" defer></script>
+</body>
+</html>
